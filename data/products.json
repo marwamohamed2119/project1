@@ -1,0 +1,21 @@
+
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": "30000",
+    "image": "laptop.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Iphone 11",
+    "price": "20000",
+    "image": "iphone 11.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Mouse",
+    "price": "500",
+    "image": "mouse.webp"
+  }
+]
