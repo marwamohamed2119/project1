@@ -1,10 +1,5 @@
+
 <?php
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
-}
-?>
-<?php
-session_start();
 $data = file_get_contents("data/products.json");
 $products = json_decode($data, true);
 ?>
